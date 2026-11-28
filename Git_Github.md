@@ -181,3 +181,7 @@ git commit -m "resolved conflict in app.js"
 > **Note:** To cancel a merge that has conflicts, use `git merge --abort`.
 
 > **Note:** If `git checkout` fails with "Your local changes would be overwritten", either commit the changes or use `git stash` first (`git stash pop` to restore them).
+
+## Forking 
+1. A fork is an new repo that shares code and visiblity settings with the orginal "upstream" repo
+2. fork is a rough copy.
