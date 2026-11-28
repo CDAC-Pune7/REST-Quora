@@ -66,15 +66,17 @@ git config --global --list
 ### init command
 1. used to create a new git repo
 2. git init
+3. git add .
+4. git commit -m "first commit"
+5. git remote add origin <-link->
+    1. create a new repo
+    2. copy the link of repo
+    3. git remote add origin https://github.com/CDAC-Pune7/REST-Quora.git
+6. git remote -v (to verify remote)
+7. git branch (to check branch)
+8. git branch -M main (to rename branch)
+9. git push origin main
 
+>**Note** : instead of writing "git push origin main" every time we can type "git push" run the following command --> "git push -u origin main"
 
-
-
-
-
-
-3. git remote add origin <-link->
-4. git remote -v (to verify remote)
-5. git branch (to check branch)
-6. git branch -M main (to rename branch)
-7. git push origin main
+>**Note** : incase we just modify the content and did not create run the following command --> git commit -am "added dot"
