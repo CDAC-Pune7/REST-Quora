@@ -80,3 +80,6 @@ git config --global --list
 >**Note** : instead of writing "git push origin main" every time we can type "git push" run the following command --> "git push -u origin main"
 
 >**Note** : incase we just modify the content and did not create new file then run the following command --> git commit -am "git notes updated!"
+
+## git Branches
+![Brach workflow](images/image.png)
