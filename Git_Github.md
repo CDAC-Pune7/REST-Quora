@@ -110,5 +110,74 @@ git config --global --list
         1. git checkout main
         2. git pull origin main
 
-### Merge Conflicts
-1. An event that takes place when git is unable to automatically resolve differences in code blw two commits.
+## Merge Conflicts
+
+### What is a merge conflict?
+- It happens when two branches change the **same lines** of the same file and Git cannot decide which version to keep.
+- Git stops the merge and asks us to resolve it manually.
+
+### Steps to create a conflict
+`app.js` already has this loop:
+```javascript
+for(let i=0;i<5;i++){
+    console.log(i);
+}
+```
+
+1. On `main`, add this line after the loop and commit:
+```javascript
+console.log("hello world!");
+```
+```bash
+git checkout main
+git add app.js
+git commit -m "main: add hello world"
+```
+2. Switch to `feature1`, add this line after the loop (same place) and commit:
+```javascript
+console.log("hi!");
+```
+```bash
+git checkout feature1
+git add app.js
+git commit -m "feature1: add hi"
+```
+3. Go back to `main` and merge `feature1` (conflict occurs):
+```bash
+git checkout main
+git merge feature1
+```
+
+### Conflict markers
+```javascript
+for(let i=0;i<5;i++){
+    console.log(i);
+}
+<<<<<<< HEAD
+console.log("hello world!");
+=======
+console.log("hi!");
+>>>>>>> feature1
+```
+- `<<<<<<< HEAD` to `=======` : changes in the current branch (`main`)
+- `=======` to `>>>>>>> feature1` : changes in the incoming branch (`feature1`)
+
+### Steps to resolve a conflict
+1. Open `app.js`.
+2. Keep the code we want and **delete all marker lines** (`<<<<<<<`, `=======`, `>>>>>>>`).
+```javascript
+for(let i=0;i<5;i++){
+    console.log(i);
+}
+console.log("hello world!");
+console.log("hi!");
+```
+3. Stage and commit:
+```bash
+git add app.js
+git commit -m "resolved conflict in app.js"
+```
+
+> **Note:** To cancel a merge that has conflicts, use `git merge --abort`.
+
+> **Note:** If `git checkout` fails with "Your local changes would be overwritten", either commit the changes or use `git stash` first (`git stash pop` to restore them).
