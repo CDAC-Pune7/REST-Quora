@@ -104,3 +104,7 @@ git config --global --list
     eg. git merge main
 3. create PR (on github)
     - it lets us tell others about changes we have pushed to a branch in a repository on github
+4. pull command
+    - used to fetch and downlaod content from a remote repo and immedialtey update the local repo to match that content.
+    - git pull origin main
+    
