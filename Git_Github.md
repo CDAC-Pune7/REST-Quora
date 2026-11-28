@@ -73,9 +73,7 @@ git config --global --list
     2. copy the link of repo
     3. git remote add origin https://github.com/CDAC-Pune7/REST-Quora.git
 6. git remote -v (to verify remote)
-7. git branch (to check branch)
-8. git branch -M main (to rename branch)
-9. git push origin main
+7. git push origin main
 
 >**Note** : instead of writing "git push origin main" every time we can type "git push" run the following command --> "git push -u origin main"
 
@@ -83,3 +81,7 @@ git config --global --list
 
 ## git Branches
 ![Brach workflow](images/image.png)
+### Branch commands
+    1. git branch (to check branch)
+    2. git branch (to check branch)
+    3. git branch -M main (to rename branch)
