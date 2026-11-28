@@ -103,8 +103,10 @@ git config --global --list
 2. git merge <-branch name-> (to merge 2 branches)
     eg. git merge main
 3. create PR (on github)
-    - it lets us tell others about changes we have pushed to a branch in a repository on github
-4. pull command
-    - used to fetch and downlaod content from a remote repo and immedialtey update the local repo to match that content.
-    - git pull origin main
+    1. it lets us tell others about changes we have pushed to a branch in a repository on github
+    2. pull command
+        - used to fetch and downlaod content from a remote repo and immedialtey update the local repo to match that content.
+        (asumming changes are made in feature1 and we are on feature1 branch)
+        1. git checkout main
+        2. git pull origin main
     
