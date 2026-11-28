@@ -82,6 +82,14 @@ git config --global --list
 ## git Branches
 ![Brach workflow](images/image.png)
 ### Branch commands
-    1. git branch (to check branch)
-    2. git branch (to check branch)
-    3. git branch -M main (to rename branch)
+1. git branch (to check branch)
+2. git branch (to check branch)
+3. git branch -M main (to rename branch)
+4. git checkout -b <-new branch name-> (to create new branch)
+    - eg. git checkout -b feature1
+5. git checkout <-brach name-> (to navigate)
+    - eg. git checkout main
+6. git branch -d <-branch name-> (to delete branch)
+    eg. git git branch -d test
+
+> **note** : create app.js in REST folder and switch to feature1 branch
