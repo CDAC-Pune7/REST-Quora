@@ -83,13 +83,12 @@ git config --global --list
 ![Brach workflow](images/image.png)
 ### Basic Branch commands
 1. git branch (to check branch)
-2. git branch (to check branch)
-3. git branch -M main (to rename branch)
-4. git checkout -b <-new branch name-> (to create new branch)
+2. git branch -M main (to rename branch)
+3. git checkout -b <-new branch name-> (to create new branch)
     - eg. git checkout -b feature1
-5. git checkout <-brach name-> (to navigate)
+4. git checkout <-brach name-> (to navigate)
     - eg. git checkout main
-6. git branch -d <-branch name-> (to delete branch)
+5. git branch -d <-branch name-> (to delete branch)
     eg. git git branch -d test
 
 > **note** : create app.js in REST folder and switch to feature1 branch
@@ -110,5 +109,6 @@ git config --global --list
         (asumming changes are made in feature1 and we are on feature1 branch)
         1. git checkout main
         2. git pull origin main
-    
- 
+
+### Merge Conflicts
+1. An event that takes place when git is unable to automatically resolve differences in code blw two commits.
