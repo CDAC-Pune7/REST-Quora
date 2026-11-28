@@ -81,7 +81,7 @@ git config --global --list
 
 ## git Branches
 ![Brach workflow](images/image.png)
-### Branch commands
+### Basic Branch commands
 1. git branch (to check branch)
 2. git branch (to check branch)
 3. git branch -M main (to rename branch)
@@ -93,3 +93,14 @@ git config --global --list
     eg. git git branch -d test
 
 > **note** : create app.js in REST folder and switch to feature1 branch
+### setting Upstream branch
+    1. git push --set-upstream origin feature1
+
+### Merging code (2 or 3 use any one approch)
+1. git diff <-branch name-> (to compare commits,branches,files and more)
+    - right now we are in feature1 branch 
+    - eg. git diff main
+2. git merge <-branch name-> (to merge 2 branches)
+    eg. git merge main
+3. create PR (on github)
+    - it lets us tell others about changes we have pushed to a branch in a repository on github
