@@ -1,0 +1,15 @@
+<%- include("includes/header.ejs") %>
+<body>
+    <main>
+        <div class="feed">
+        <h1>Edit post</h1>
+        <p>username : <%= post.username %></p>
+        <form method="post" action="/posts/<%= post.id %>?_method=Patch">
+            <textarea name="content" cols="36" rows="5" placeholder="Enter your post"><%= post.content %></textarea>
+             <div class="buttons">
+                <button>Submit</button>
+             </div>
+        </form>
+        </div>
+    </main>
+</body>

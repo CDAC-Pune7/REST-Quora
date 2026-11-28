@@ -1,0 +1,56 @@
+body{
+    background-color: #F1F2F2;
+    font-family: "inter";
+}
+a{
+    text-decoration: none;
+}
+main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+h1{
+    color: #ab2200 ;
+   
+}
+.feed{
+    width: 500px;
+}
+.post{
+    background-color:#FFFFFF ;
+    border: 1px solid #DEE0E1;
+    box-sizing: border-box;
+    margin-bottom: 15px;
+    padding: 0px 20px;
+    display: block;
+    border-radius: 10px;
+    width: 500px;
+}
+#username{
+    font-style: bold;
+    color: #636466;
+     margin-bottom: -10px;
+}
+#username i{
+    margin-right: 10px;
+    font-size: large;
+    color: #c0c0c0;
+}
+.content{
+    color: #282829;
+}
+#newPostbutton{
+    text-decoration: none;
+    color: white;
+    background-color: #2B6DAD;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+    display: block;
+    width: 30%;
+    box-sizing: border-box;
+    margin-top: 20px;
+}

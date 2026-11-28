@@ -1,0 +1,19 @@
+<%- include("includes/header.ejs") %>
+<body>
+    <main>
+        <div class="feed">
+    <h1>Quora</h1>
+    
+    <% for( post of posts) { %>
+        <a href="http://localhost:8080/posts/<%= post.id %>">
+        <div class="post">
+            <h3 id="username"><i class="fa-solid fa-user"></i><%= post.username %></h3>
+            <h4 class="content"><%= post.content %></h4>
+        </div>
+        </a>
+    <% } %>
+    <a id="newPostbutton" href="http://localhost:8080/posts/new">Create new post</a>
+    </div>
+    </main>
+</body>
+</html>

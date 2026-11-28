@@ -1,0 +1,18 @@
+<%- include("includes/header.ejs") %>
+<body>
+    <main>
+        <div class="feed">
+        <h1>Post</h1>
+        <div class="post">
+            <h3 id="username"><%= post.username %></h3>
+            <h4 class="content"><%= post.content %></h4>
+        </div>
+        <div class="buttons">
+            <a id="newPostbutton" href="http://localhost:8080/posts/<%= post.id %>/edit">Edit</a>
+            <form method="post" action="/posts/<%= post.id %>?_method=Delete">
+                <button style="background-color: #ab2200;">Delete</button>
+            </form>
+        </div>
+        </div>
+    </main>
+</body>

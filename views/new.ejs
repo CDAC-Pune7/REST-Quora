@@ -1,0 +1,17 @@
+<%- include("includes/header.ejs") %>
+<body>
+    <main>
+    <form method="post" action="/post">
+        <h1 style="margin-bottom: 0px;">Create post</h1>
+        <input type="text" placeholder="Enter username" name="username">
+        <textarea name="content" cols="36" rows="5" placeholder="Enter your post"></textarea>
+        <div class="buttons">
+        <button>Add post</button>
+        <!-- <a id="newPostbutton" type="submit"> Add post</a> -->
+        <a style="background-color: rgb(56, 56, 56);" id="newPostbutton" href="http://localhost:8080/posts"> Go back</a>
+        </div>
+    </form>
+    
+    </main>
+</body>
+</html>

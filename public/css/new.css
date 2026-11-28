@@ -1,0 +1,48 @@
+body{
+    font-family: "inter";
+}
+form{
+    width: 500px;
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: column;
+    gap: 20px;
+}
+
+input{
+    display: block;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #DEE0E1 ;
+    background-color: #FFFFFF ;
+}
+textarea{
+    font-family: inherit;
+    display: block;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #DEE0E1 ;
+    background-color: #FFFFFF ;
+}
+button{
+    padding: 10px 18px;
+    background-color: #2B6DAD;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    width: 50%;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+#newPostbutton{
+    margin-top: 0px;
+   width: 50%;
+}
+.buttons{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    color: white;
+}

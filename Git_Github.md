@@ -1,0 +1,80 @@
+# Git and Github notes
+## what is Git ?
+- Free and open source **version control system**
+- version control system --> tools that help to tracks changes in code
+- Uses
+    1. track histroy 
+    2. help to collaborate
+## what is Github?
+    website where we host repositories(repo) online
+
+## steps to create repository on GitHub
+1. Sign in at github.com.
+2. Click + (top-right) → New repository.
+3. Enter a repo name (no spaces, e.g. my-first-repo).
+4. Choose Public or Private.
+5. Optionally tick Add a README, and pick a .gitignore and license.
+6. Click Create repository
+
+>**Note** : A commit is a saved snapshot of project at a specific moment in Git.
+
+### install git
+1. download git from https://git-scm.com/
+2. Enter : git --> to see all commands of git
+
+## configuring git
+```bash
+git config --global user.name "my Name"
+git config --global user.email "someone@email.com"
+```
+Check git configuration : 
+```bash
+git config --global user.name
+git config --global user.email
+git config --global --list
+```
+## Basics Commands
+### clone command
+1. cloning a repository on our local machine
+2. git clone <-Repo link->
+3. eg. git clone https://github.com/CDAC-Pune7/REST-Quora.git
+
+>**Note** to see hiden files : ls -force
+
+### status command
+1. displays the state of the code
+2. git status 
+
+### add command
+1. adds new or changed files in working directory to the git staging area.
+2. git add <-file name->
+3. for adding all files use 
+    - git add .
+4. eg. git add style.css
+
+### commit command
+1. it is the record of change
+2. git commit -m "some message"
+3. eg. git commit -m "added style.css"
+
+### push command
+1. upload local repo content to remote repo
+2. git push origin main
+
+## coverting Project to github repository
+
+### init command
+1. used to create a new git repo
+2. git init
+
+
+
+
+
+
+
+3. git remote add origin <-link->
+4. git remote -v (to verify remote)
+5. git branch (to check branch)
+6. git branch -M main (to rename branch)
+7. git push origin main
