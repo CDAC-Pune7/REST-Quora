@@ -1,14 +1,14 @@
-# Git and Github notes
-## what is Git ?
+# Git and GitHub Notes
+## What is Git ?
 - Free and open source **version control system**
-- version control system --> tools that help to tracks changes in code
+- Version control system --> tools that help to tracks changes in code
 - Uses
-    1. track histroy 
-    2. help to collaborate
-## what is Github?
-    website where we host repositories(repo) online
+    1. Track histroy 
+    2. Help to collaborate
+## What is GitHub?
+    Website where we host repositories(repo) online
 
-## steps to create repository on GitHub
+## Steps to create repository on GitHub
 1. Sign in at github.com.
 2. Click + (top-right) → New repository.
 3. Enter a repo name (no spaces, e.g. my-first-repo).
@@ -18,95 +18,95 @@
 
 >**Note** : A commit is a saved snapshot of project at a specific moment in Git.
 
-### install git
-1. download git from https://git-scm.com/
-2. Enter : git --> to see all commands of git
+### Install Git
+1. Download Git from https://git-scm.com/
+2. Enter : git --> to see all commands of Git
 
-## configuring git
+## Configuring Git
 ```bash
 git config --global user.name "my Name"
 git config --global user.email "someone@email.com"
 ```
-Check git configuration : 
+Check Git configuration : 
 ```bash
 git config --global user.name
 git config --global user.email
 git config --global --list
 ```
 ## Basics Commands
-### clone command
-1. cloning a repository on our local machine
+### Clone command
+1. Cloning a repository on our local machine
 2. git clone <-Repo link->
-3. eg. git clone https://github.com/CDAC-Pune7/REST-Quora.git
+3. Eg. git clone https://github.com/CDAC-Pune7/REST-Quora.git
 
 >**Note** to see hiden files : ls -force
 
-### status command
-1. displays the state of the code
+### Status command
+1. Displays the state of the code
 2. git status 
 
-### add command
-1. adds new or changed files in working directory to the git staging area.
+### Add command
+1. Adds new or changed files in working directory to the Git staging area.
 2. git add <-file name->
-3. for adding all files use 
+3. For adding all files use 
     - git add .
-4. eg. git add style.css
+4. Eg. git add style.css
 
-### commit command
-1. it is the record of change
+### Commit command
+1. It is the record of change
 2. git commit -m "some message"
-3. eg. git commit -m "added style.css"
+3. Eg. git commit -m "added style.css"
 
-### push command
-1. upload local repo content to remote repo
+### Push command
+1. Upload local repo content to remote repo
 2. git push origin main
 
-## coverting Project to github repository
+## Coverting Project to GitHub repository
 
-### init command
-1. used to create a new git repo
+### Init command
+1. Used to create a new Git repo
 2. git init
 3. git add .
 4. git commit -m "first commit"
 5. git remote add origin <-link->
-    1. create a new repo
-    2. copy the link of repo
+    1. Create a new repo
+    2. Copy the link of repo
     3. git remote add origin https://github.com/CDAC-Pune7/REST-Quora.git
 6. git remote -v (to verify remote)
 7. git push origin main
 
->**Note** : instead of writing "git push origin main" every time we can type "git push" run the following command --> "git push -u origin main"
+>**Note** : Instead of writing "git push origin main" every time we can type "git push" run the following command --> "git push -u origin main"
 
->**Note** : incase we just modify the content and did not create new file then run the following command --> git commit -am "git notes updated!"
+>**Note** : Incase we just modify the content and did not create new file then run the following command --> git commit -am "git notes updated!"
 
-## git Branches
+## Git Branches
 ![Brach workflow](images/image.png)
 ### Basic Branch commands
 1. git branch (to check branch)
 2. git branch -M main (to rename branch)
 3. git checkout -b <-new branch name-> (to create new branch)
-    - eg. git checkout -b feature1
+    - Eg. git checkout -b feature1
 4. git checkout <-brach name-> (to navigate)
-    - eg. git checkout main
+    - Eg. git checkout main
 5. git branch -d <-branch name-> (to delete branch)
-    eg. git git branch -d test
+    Eg. git git branch -d test
 
-> **note** : create app.js in REST folder and switch to feature1 branch
-### setting Upstream branch
+> **Note** : Create app.js in REST folder and switch to feature1 branch
+### Setting Upstream branch
     1. git push --set-upstream origin feature1
 
 ### Merging code (2 or 3 use any one approch)
 1. git diff <-branch name-> (to compare commits,branches,files and more)
-    - right now we are in feature1 branch 
-    - eg. git diff main
+    - Right now we are in feature1 branch 
+    - Eg. git diff main
 2. git merge <-branch name-> (to merge 2 branches)
-    eg. git merge main
-3. create PR (on github)
-    1. it lets us tell others about changes we have pushed to a branch in a repository on github
-        - merge feature1 file to main in github.
-    2. pull command
-        - used to fetch and downlaod content from a remote repo and immedialtey update the local repo to match that content.
-        (asumming changes are made in feature1 and we are on feature1 branch)
+    Eg. git merge main
+3. Create PR (on GitHub)
+    1. It lets us tell others about changes we have pushed to a branch in a repository on GitHub
+        - Merge feature1 file to main in GitHub.
+    2. Pull command
+        - Used to fetch and downlaod content from a remote repo and immedialtey update the local repo to match that content.
+        (Asumming changes are made in feature1 and we are on feature1 branch)
         1. git checkout main
         2. git pull origin main
 
@@ -184,4 +184,4 @@ git commit -m "resolved conflict in app.js"
 
 ## Forking 
 1. A fork is an new repo that shares code and visiblity settings with the orginal "upstream" repo
-2. fork is a rough copy.
+2. Fork is a rough copy.
